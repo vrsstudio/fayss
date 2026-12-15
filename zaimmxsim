@@ -1,65 +1,53 @@
 [
 {
     "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/lemonzamx.png",
-    "company_name": "Sin aval ni garantías",
-    "loan_amount":"Hasta 250 000 mxn",
-   "url": "https://tds.pdl-profit.com/h/1ro96958e436cbd54"
-  },
-{
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/creditiomx.png",
-    "company_name": "Solicita sin salir de casa",
-    "loan_amount":"Hasta 120 000 mxn",
-   "url": "https://tds.pdl-profit.com/h/1rf26a0f0233ad855"
-  },
-{
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/loaneymx.png",
-    "company_name": "Proceso 100% en linea",
-    "loan_amount":"Hasta 98 000 mxn",
-   "url": "https://track-pdlp.com/h/1rek68860968c840c"
-  },
-{
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/binixmx.png",
-    "company_name": "Sin aval ni garantías",
-    "loan_amount":"Hasta 24 000 mxn",
-   "url": "https://track-pdlp.com/h/1qd668860ad3170b1"
-  },
-{
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/finpugmx.png",
-    "company_name": "Obtén dinero en línea gratis ahora",
-    "loan_amount":"Hasta 110 000 mxn",
-   "url": "https://tds.pdl-profit.com/h/1r0a688d303ee60a9"
+    "company_name": "Dinero para cualquier propósito",
+    "loan_amount":"Hasta 65 000 mxn",
+   "url": "https://track-pdlp.com/h/1ro96958e436cbd54?subid=mx10"
   },
 {
     "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/zaimoomx.png",
-    "company_name": "Préstamo rápido para cubrir gastos imprevistos",
-    "loan_amount":"Hasta 45 600 mxn",
-   "url": "https://track-pdlp.com/h/1qqb68860a98229aa"
+    "company_name": "Tu préstamo aprobado en minutos",
+    "loan_amount":"Hasta 50 000 $",
+   "url": "https://track-pdlp.com/h/1qqb68860a98229aa?subid=mx10"
   },
 {
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/fiestamx.png",
-    "company_name": "Obtén dinero en línea gratis ahora",
-    "loan_amount":"Hasta 97 000 mxn",
-   "url": "https://track-pdlp.com/h/1r306891ae80d592a"
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/finpugmx.png",
+    "company_name": "Crédito rápido sin papeleo",
+    "loan_amount":"Hasta 19 000 $",
+   "url": "https://track-pdlp.com/h/1r0a688d303ee60a9?subid=mx10"
   },
 {
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/amigoslonmxn.png",
-    "company_name": "Sin aval ni garantías",
-    "loan_amount":"Hasta 90 000 mxn",
-   "url": "https://tds.pdl-profit.com/h/1qne6891ae7ca7b77"
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/finolomx.png",
+    "company_name": "¿Gastos inesperados? Encuentra un préstamo",
+    "loan_amount":"Hasta 80 000 $",
+   "url": "https://track-pdlp.com/h/1rc4688609d1b24ff?subid=mx10"
+  },
+
+{
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/creditioes.png",
+    "company_name": "Dinero al instante en tu tarjeta",
+    "loan_amount":"Hasta 30 000 $",
+   "url": "https://track-pdlp.com/h/1rf26a0f0233ad855?subid=mx10"
   },
 {
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/creditnicemx.png",
-    "company_name": "Obtén dinero en línea gratis ahora",
-    "loan_amount":"Hasta 80 000 mxn",
-   "url": "https://track-pdlp.com/h/1qpt68860acb2cf74"
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/binixmx.png",
+    "company_name": "Solicita tu préstamo en 5 minutos",
+    "loan_amount":"Hasta 15 000 $",
+   "url": "https://track-pdlp.com/h/1qd668860ad3170b1?subid=mx10"
   },
 {
     "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/moneymarketmx.png",
-    "company_name": "Recibe tu dinero en menos de 10 minutos",
-    "loan_amount":"Hasta 20 000 mxn",
-   "url": "https://track-pdlp.com/h/1rab6891ae808c54a"
+    "company_name": "Solicita desde tu móvil",
+    "loan_amount":"Hasta 95 000 mxn",
+   "url": "https://track-pdlp.com/h/1rab6891ae808c54a?subid=mx10"
+  },
+{
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/fiestamx.png",
+    "company_name": "Tu solicitud lista en pocos minutos",
+    "loan_amount":"Hasta 150 000 $",
+   "url": "https://track-pdlp.com/h/1r306891ae80d592a?subid=mx10"
   }
-
 
 
 
